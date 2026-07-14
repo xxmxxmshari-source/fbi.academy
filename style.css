@@ -1,0 +1,248 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050b18;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+body{
+   background: #050b18;
+    color:white;
+    font-family:'Poppins',sans-serif;
+}
+
+
+/* Header */
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#020611;
+    border-bottom:2px solid #0757c9;
+    z-index:1000;
+}
+
+
+.logo h2{
+    color:#1e88ff;
+    font-family:'Oswald';
+}
+
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+
+nav ul li a:hover{
+    color:#1e88ff;
+}
+
+
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.7),
+    rgba(0,0,0,.9)
+    ),
+    url("assets/img/fbi.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+
+.hero-content h1{
+    font-size:60px;
+    color:#1e88ff;
+}
+
+
+.hero-content h2{
+    font-size:35px;
+}
+
+
+.hero-content h3{
+    font-size:40px;
+}
+
+
+.hero-content p{
+    font-size:25px;
+    color:#aaa;
+}
+
+
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 40px;
+    background:#0757c9;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+
+.btn:hover{
+    background:#1e88ff;
+}
+
+
+
+/* Sections */
+
+section{
+    padding:100px 8%;
+}
+
+
+.container h2{
+    text-align:center;
+    font-size:40px;
+    color:#1e88ff;
+    margin-bottom:40px;
+}
+
+
+
+/* Cards */
+
+.card,
+.academy-card,
+.vision-box,
+.timeline-box{
+
+    background:#0b162d;
+    padding:30px;
+    border-radius:15px;
+    border:1px solid #164d99;
+    transition:.3s;
+
+}
+
+
+.card:hover,
+.academy-card:hover{
+
+    transform:translateY(-8px);
+    border-color:#1e88ff;
+
+}
+
+
+
+.cards{
+
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+.academy-card h3{
+    color:#1e88ff;
+    margin-bottom:15px;
+}
+
+
+.academy-card i{
+    color:#1e88ff;
+    font-size:35px;
+}
+
+
+
+.timeline{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+
+}
+
+
+
+footer{
+
+    background:#020611;
+    text-align:center;
+    padding:40px;
+    border-top:2px solid #0757c9;
+
+}
+
+
+footer h2{
+    color:#1e88ff;
+}
+
+
+footer h3{
+    font-size:30px;
+}
+
+
+
+/* Mobile */
+
+@media(max-width:800px){
+
+header{
+    flex-direction:column;
+}
+
+
+nav ul{
+    flex-wrap:wrap;
+}
+
+
+.hero-content h1{
+    font-size:40px;
+}
+
+
+.timeline{
+    grid-template-columns:1fr;
+}
+
+}
+
